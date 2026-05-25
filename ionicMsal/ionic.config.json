@@ -1,0 +1,7 @@
+{
+  "name": "ionicMsal",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

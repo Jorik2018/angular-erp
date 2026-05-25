@@ -1,0 +1,35 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      Blank
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      Blank
+    </ion-toolbar>
+  </ion-header>
+
+
+  <div style="display: flex; flex-direction: column;">
+    <button *ngIf="!activeAccount"  (click)="loginRedirect()">Login Redirect</button>
+    <button style="margin-top: 20px;" (click)="logoutRedirect()">Logout Redirect</button>
+    <button style="margin-top: 20px;" (click)="logout()">Logout</button>
+    <div style="padding: 20px;">
+      <b>activeAccount:</b>
+      <div [innerHTML]="activeAccount"></div>
+    </div>
+    <div style="padding: 20px;background-color: aquamarine;">
+      <b>tokenResponse:</b>
+      <div [innerHTML]="tokenResponse"></div>
+    </div>
+    <div style="padding: 20px;background-color: rgb(255, 186, 186);">
+      <b>userProfile:</b>
+      <div [innerHTML]="userProfile"></div>
+    </div>
+  </div>
+
+</ion-content>

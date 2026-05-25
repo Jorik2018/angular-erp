@@ -1,0 +1,14 @@
+{
+  "appId": "pe.telefonica.ionicmsal",
+  "appName": "Mi-Movistar-Empresas",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "plugins": {
+    "MsalPlugin": {
+      "clientId": "381a63ba-e125-40d1-810f-30ebbd0f47f0",
+      "authority": "https://telefonicaperuscrtyb2bdev.b2clogin.com/telefonicaperuscrtyb2bdev.onmicrosoft.com/B2C_1_signupsignin1",
+      "redirectUri": "msauth://pe.telefonica.ionicmsal/1wIqXSqBj7w%2Bh11ZifsnqwgyKrY%3D",
+      "scopes": ["openid", "profile"]
+    }
+  }
+}
